@@ -4,6 +4,11 @@
 }
 
 
+.page-hero{
+    width: 100%;
+    height: 100dvh;
+}
+
 .menu{
     width: 100%;
     height: 17vh;
@@ -14,15 +19,11 @@
     align-content: center;
 }
 
-.items-menu{
-    border: 2px solid white;
-}
-
 .logo{
     width: 90%;
     height: 90%;
     border-radius: 50%;
-    background-image: url(../images/logoIconOrange.png);
+    background-image: url(../images/vinyl-record.png);
     background-size: cover;
     background-position: center;
     animation-name: spin;
@@ -122,18 +123,15 @@ to{
 } 
 
 
-.vlogButton{
-        margin-top: 10%;
-    width: 90%;
-}
 
 
 .btnCatalog{
     background-color: #f7a465;
     outline: none;
     border: none;
-    width: 33%;
+    width: 15%;
     height: 75px;
+    transition-duration: 0.8s;
     text-align: center;
     border-radius: 50px;
     align-content: center;
@@ -143,12 +141,150 @@ to{
     font-family: "BBH Hegarty", sans-serif;
     font-weight: 600;
     font-style: normal;
-    &:hover{
-        transform: scale(1.1);
-        transition-duration: 0.8s;
-    }
+    position: absolute;
+    top: 75%;
+    left: 2%;
+}
+
+
+.btnCatalog::after{
+    width: 100%;
+    height: 100%;
+    content: "Наш каталог";
+    border-radius: 50px;
+    text-align: center;
+    align-content: center;
+    background-color:#f7a465; 
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.btnCatalog:hover::after{
+    animation-name: buttonAnimation;
+    animation-duration: 1.5s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes buttonAnimation{
+from{
+    transform: translate(0);
+} 
+to{
+    transform: translateX(300px);
+    opacity: 0;
+}
 }
 
 
 
+.Left{
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 65px 200px;
+    grid-template-rows: 65px;  
+   align-content: center;
+}
+.poisk{
+  border-radius: 50px;
+  background-image:url(../images/logoIconOrange.png);
+  background-color: #f7a465;
+}
+.cont{  
+    color: rgb(255, 255, 255);
+     font-family: Arial, Helvetica, sans-serif;
+      border-radius: 50px;
+      font-size: 30px;
+      background-color: #f7a465;
+      text-align: center;
+      align-content: center;
+}
 
+#tovar{
+    background-color:rgb(19, 21, 26);
+}
+
+.menu2{
+    width: 100%;
+    height: 40vh;
+    
+    display: grid;
+    gap: 50px;
+     
+    justify-content: center;
+    grid-template-columns: 500px 500px 500px;
+    align-content:center ;
+    grid-template-rows: 250px;
+}
+
+.cards-block{ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    transition-duration: 0.8s;
+    &:hover{
+        transform:translateY(-20px);
+        background-color:rgba(84, 85, 83, 0.75);
+
+    }
+}
+
+
+.circle-image{
+    border-radius: 50%;
+    background-color: #f7a465;
+    background-image: url(../images/plastina.webp);
+    background-size: 70px 70px;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 110px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circle-image1{
+    border-radius: 50%;
+    background-color: #f7a465;
+    background-image: url(../images/plastina2.webp);
+    background-size: 70px 70px;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 110px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circle-image2{
+    border-radius: 50%;
+    background-color: #f7a465;
+    background-image: url(../images/plastina3.webp);
+    background-size: 70px 70px;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 110px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title{
+    font-size: 28px;
+    line-height: 38px;
+    font-weight: 600;
+    font-family: Involve, sans-serif;
+    letter-spacing: 0.6px;
+    color: white;
+    text-align: center;
+}
+
+.description-title{
+    font-family: Roboto;
+    line-height: 30px;
+    font-size: 17px;
+    text-align: center;
+    color: white;
+}
